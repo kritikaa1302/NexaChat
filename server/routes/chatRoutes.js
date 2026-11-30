@@ -7,8 +7,7 @@ const{
   clearChat,
   generateImage,
 } = require("../controllers/chatController");
-router.get(
-  "/",
+router.get(  "/",
   authMiddleware,
   getChat
 );
