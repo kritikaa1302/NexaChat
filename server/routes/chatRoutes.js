@@ -11,6 +11,9 @@ router.get(  "/",
   authMiddleware,
   getChat
 );
+
+
+
 router.post(
   "/",
   authMiddleware,
